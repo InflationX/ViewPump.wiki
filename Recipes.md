@@ -23,6 +23,24 @@ class AppCompatInterceptor : Interceptor {
 }
 ```
 
+## Hide Views with no Content Description
+
+In order to encourage more accessible apps, you might consider hiding views with no content description.
+
+```kotlin
+class AccessibilityEncouragingInterceptor : Interceptor {
+  override fun intercept(chain: Interceptor.Chain): InflateResult {
+    val result = chain.proceed(chain.request())
+    result.view()?.let { 
+      if (it.isClickable && it.contentDescription.isNullOrEmpty()) {
+        it.visibility = View.INVISIBLE
+      }
+    }
+    return result
+  }
+}
+```
+
 ## Draw Over a View
 
 When some sort of condition is met, you might want to highlight a certain view. This is how you could draw the bounds of all non-`ViewGroup`s.
