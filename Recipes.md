@@ -23,7 +23,7 @@ class AppCompatInterceptor : Interceptor {
 }
 ```
 
-## Hide Views with no Content Description
+## Hide Views Without Content Description
 
 In order to encourage more accessible apps, you might consider hiding views with no content description.
 
