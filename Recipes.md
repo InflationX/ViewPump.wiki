@@ -72,3 +72,7 @@ class ViewBoundsInterceptor : Interceptor {
 ## Swap out Assets or Views
 
 The [android-geocities-theme](https://github.com/dvoiss/android-geocities-theme) library makes use of ViewPump to [update the images](https://github.com/dvoiss/android-geocities-theme/blob/master/library/src/main/java/com/dvoiss/geocities/interceptors/ImageViewInterceptor.kt) that are set in `ImageView`s, [blink & scroll text](https://github.com/dvoiss/android-geocities-theme/blob/master/library/src/main/java/com/dvoiss/geocities/interceptors/TextViewInterceptor.kt) in `TextView`s, and [change the background](https://github.com/dvoiss/android-geocities-theme/blob/master/library/src/main/java/com/dvoiss/geocities/interceptors/ContentFrameLayoutInterceptor.kt) of the `ContentFrameLayout`.
+
+## Update Hardcoded Strings with New Text
+
+[Philology](https://github.com/JcMinarro/Philology) uses ViewPump to intercept the view inflation process and reword string resources to dynamically replace strings of your app or provide translations for new languages over-the-air without needing to publish a new release on Google Play.
